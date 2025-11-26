@@ -5,7 +5,7 @@ public class Program {
 
         ArrayList<Vehicle> list = new ArrayList<Vehicle>();
 
-        Vehicle v1 = new Vehicle("Vesba", 2019);
+        Vehicle v1 = new Vehicle("Banana boat", 2019);
         Vehicle c1 = new Car("toyota", 2020);
         Vehicle m1 = new Motorcycle("Yamaha", 2022);
         Vehicle b1 = new Bicycle("Trinx", 2024);
